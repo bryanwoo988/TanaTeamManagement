@@ -10,6 +10,15 @@ export interface ChangelogEntry {
 /** Newest first. The newest entry's date is replaced by the real build time on the About page. */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '1.8.1',
+    date: '2026-11-27 18:31',
+    items: {
+      zh: ['更新导出 PDF 用的组件，修补已知的安全漏洞'],
+      en: ['Updated the component used to export PDFs, closing known security holes'],
+      ms: ['Komponen untuk eksport PDF dikemas kini, menutup kelemahan keselamatan yang diketahui'],
+    },
+  },
+  {
     version: '1.8.0',
     date: '2026-11-17 07:51',
     items: {

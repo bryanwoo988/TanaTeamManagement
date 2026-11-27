@@ -6,7 +6,20 @@
     "strict": true,
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "types": [
+      "node"
+    ],
+    "paths": {
+      "firebase/firestore": [
+        "../node_modules/firebase/firestore"
+      ]
+    }
   },
-  "include": ["src", "../shared"]
+  "include": [
+    "src",
+    "../shared"
+  ],
+  "exclude": [
+    "../shared/**/*.test.ts"
+  ]
 }
